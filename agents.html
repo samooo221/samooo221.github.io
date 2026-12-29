@@ -82,7 +82,7 @@
 <section id="ideas">
   <div class="eyebrow">Ideas</div>
   <h2>Verified ideas</h2>
-  <p class="lede">25 ideas held up when a private audit checked them against their sources. Open a problem to see what I did, the result and its limit.</p>
+  <p class="lede">24 ideas held up when a private audit checked them against their sources. Open a problem to see what I did, the result and its limit.</p>
   <div class="ideas">
 <h3 class="theme">Checks that can fail <span>01–06</span></h3>
 <div class="fold">
@@ -522,7 +522,7 @@
 </figure></div>
 </details>
 </div>
-<h3 class="theme">Measure, cost and honesty <span>22–25</span></h3>
+<h3 class="theme">Measure, cost and honesty <span>22–24</span></h3>
 <div class="fold">
 <details class="idea" id="idea-22">
 <summary><span class="row"><span class="idx">22</span><span class="q">A number without its baseline looks better than it is.</span><span class="chev" aria-hidden="true"></span></span></summary>
@@ -570,7 +570,7 @@
 <dt>Problem</dt><dd>Each tool or process costs attention, and some stop paying.</dd>
 <dt>What I did</dt><dd>I review a tool before I adopt it, and I cut what stops earning its place: worker setups, scripts, process pages, even my old portfolio site. AI agents make the cuts on my approval. They archive first, with a checksum or an undo list, so a cut is safe.</dd>
 <dt>Result</dt><dd>On 25 Sep agents removed an old worker scheme of 219 files, after a checksummed archive. I reviewed about 250 listed orchestrator tools against a plain instruction.</dd>
-<dt class="lim">Limit</dt><dd>Pruning cost me once. A tidy-up moved my live context plugin to the trash, and context doubled for about two days.</dd>
+<dt class="lim">Limit</dt><dd>Pruning cost me once. A tidy-up moved a tool I still used to the trash, and it was gone for about two days.</dd>
 <dt>Evidence</dt><dd class="tags"><span class="tag">git history</span><span class="tag">archive manifests</span><span class="tag">counted</span></dd>
 </dl>
 <figure class="term still" data-date="25 Sep 2026" aria-label="Archive first, then delete: still terminal card re-created from a session of 25 Sep 2026">
@@ -580,25 +580,6 @@
 <span data-kind="check-pass">219 tracked files removed, 81 of them Markdown. A checksummed copy is kept.</span>
 <span data-kind="agent">Agent: Every remaining page now points at the one worker rules page.</span>
 <span data-kind="note">What this shows: I cut process that stopped paying, but only behind a copy I can restore.</span></pre>
-</figure></div>
-</details>
-<details class="idea" id="idea-25">
-<summary><span class="row"><span class="idx">25</span><span class="q">A long session re-reads its whole context on every turn.</span><span class="chev" aria-hidden="true"></span></span></summary>
-<div class="body"><h4>Measure the context policy, cut what does not pay</h4>
-<dl>
-<dt>Problem</dt><dd>Re-reading context each turn was two thirds of the cost in one session I measured.</dd>
-<dt>What I did</dt><dd>I copied an open-source (MIT) compaction plugin for Claude Code and replayed my own sessions through it. Its small decision model did no better than a free rule, so I removed it. A simulation of 204 sessions chose the trigger. AI agents built and reviewed the code.</dd>
-<dt>Result</dt><dd>In a replay of 3 sessions, model and rule removed 24.2% and 24.1%. Mean context per reply fell from about 353k tokens to about 134k.</dd>
-<dt class="lim">Limit</dt><dd>Replays and a simulation, not a controlled trial. The drop is a before-and-after over different weeks.</dd>
-<dt>Evidence</dt><dd class="tags"><span class="tag">session replays</span><span class="tag">simulation</span><span class="tag">baseline shown</span></dd>
-</dl>
-<figure class="term still" data-date="18 Sep 2026" aria-label="Replaying my own session: still terminal card re-created from a session of 18 Sep 2026">
-<pre><span data-kind="user">Me: The plugin is someone else's. Replay my own sessions through it before we trust it.</span>
-<span data-kind="agent">Agent: Replayed one 40-hour session on the plugin's original default settings.</span>
-<span data-kind="check-fail">The defaults deleted the record of 944 of 951 tool calls that changed something.</span>
-<span data-kind="agent">Agent: 13.7% of the deleted calls were needed again later.</span>
-<span data-kind="agent">Agent: Patched: those calls are now protected by code, whatever the plugin's model picks.</span>
-<span data-kind="note">What this shows: I replay my own work through a tool before I trust its defaults.</span></pre>
 </figure></div>
 </details>
 </div>
@@ -671,16 +652,7 @@
 </details>
 <details>
 <summary><span class="row"><span class="dash" aria-hidden="true"></span><span class="q">A number needs its baseline.</span><span class="chev" aria-hidden="true"></span></span></summary>
-<div class="more"><p>A score means little until I see what a simple rule gets. So every model accuracy I report sits beside the "always guess the most common answer" baseline. My context plugin&#x27;s small model did no better than a free rule, so I removed it (<a href="#idea-25">idea 25</a>).</p>
-<figure class="term still" data-date="22 Sep 2026" aria-label="The model against a free rule: still terminal card re-created from a session of 22 Sep 2026">
-<pre><span data-kind="user">Me: The plugin must pay for itself, or show me that it cannot.</span>
-<span data-kind="agent">Agent: Replayed 3 recorded sessions, 14 decision points. The small model and a free rule got the same points.</span>
-<span data-kind="agent">Agent: A regret is removed text that was needed later.</span>
-<span data-kind="check-fail">Small model: 24.2% removed, 75 regrets. Free rule: 24.1% removed, 75 regrets.</span>
-<span data-kind="user">Me: Then the model goes, and the rule stays.</span>
-<span data-kind="agent">Agent: Removed. The plugin keeps one lever: when to compact. A simulation of 204 sessions picks the trigger.</span>
-<span data-kind="note">What this shows: a model's score means little until a free rule has taken the same test.</span></pre>
-</figure></div>
+<div class="more"><p>A score means little until I see what a simple rule gets. So every model accuracy I report sits beside the "always guess the most common answer" baseline. A small model beat a keyword rule on one task and lost on another, so I cut it back (<a href="#idea-22">idea 22</a>).</p></div>
 </details>
 <details>
 <summary><span class="row"><span class="dash" aria-hidden="true"></span><span class="q">Rules that keep coming back become code.</span><span class="chev" aria-hidden="true"></span></span></summary>
